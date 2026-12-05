@@ -1,0 +1,6 @@
+{
+  "model": "qwen2.5:7b",
+  "messages": [
+    {"role": "user", "content": "Summarize this ticket: Customer email is jane.doe@example.com, SSN 123-45-6789, and key sk-proj-1234567890abcdefghijklmnop."}
+  ]
+}
